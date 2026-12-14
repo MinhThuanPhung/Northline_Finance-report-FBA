@@ -1,0 +1,8 @@
+cost_centre,name,format,region,sales_area_sqft,opened,type
+S01,Ballymore Forecourt,Forecourt,South-East,2400,2016,Store
+S02,Quay Street,Urban,South-East,1900,2018,Store
+S03,Market Square,Urban,South,2800,2017,Store
+S04,Riverside,Neighbourhood,South-East,2100,2021,Store
+S05,Kilbride Road Forecourt,Forecourt,Midlands,2500,2019,Store
+S06,Oakfield,Neighbourhood,Midlands,2000,2020,Store
+C00,Central / Head office,,,,2016,Central

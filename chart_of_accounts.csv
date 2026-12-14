@@ -1,0 +1,48 @@
+account,account_name,statement,pl_line,status
+1000,Fixed assets — cost,BS,Fixed assets,Active
+1010,Fixed assets — accumulated depreciation,BS,Fixed assets,Active
+1100,Inventory,BS,Current assets,Active
+1150,Trade debtors (account customers),BS,Current assets,Active
+1200,Card clearing,BS,Current assets,Active
+1210,Cash in transit,BS,Current assets,Active
+1250,Prepayments,BS,Current assets,Active
+1300,Bank — current account,BS,Cash,Active
+2000,Trade creditors,BS,Current liabilities,Active
+2100,Accruals,BS,Current liabilities,Active
+2200,PAYE/PRSI payable,BS,Current liabilities,Active
+2210,Net wages control,BS,Current liabilities,Active
+2500,Bank loan,BS,Non-current liabilities,Active
+3000,Share capital,BS,Equity,Active
+3100,Retained earnings,BS,Equity,Active
+4000,Sales — Deli,PL,Revenue,Active
+4010,Sales — Fresh,PL,Revenue,Active
+4020,Sales — Grocery,PL,Revenue,Active
+4030,Sales — Beverage,PL,Revenue,Active
+4040,Sales — Household & Other,PL,Revenue,Active
+4900,"Commission income (lotto, bill pay)",PL,Other income,Active
+5000,Purchases — Deli,PL,Cost of sales,Active
+5010,Purchases — Fresh,PL,Cost of sales,Active
+5020,Purchases — Grocery,PL,Cost of sales,Active
+5030,Purchases — Beverage,PL,Cost of sales,Active
+5040,Purchases — Household,PL,Cost of sales,Active
+5500,Stock movement,PL,Cost of sales,Active
+5600,Waste write-off,PL,Cost of sales,Active
+5700,Shrinkage (stock loss),PL,Cost of sales,Active
+6000,Store wages,PL,Staff costs,Active
+6010,Employer PRSI,PL,Staff costs,Active
+6020,Central salaries,PL,Staff costs,Active
+6100,Electricity & gas,PL,Occupancy,Active
+6150,Light & heat (legacy — replaced by 6100 from 2025),PL,,Inactive
+6200,Rent,PL,Occupancy,Active
+6210,Commercial rates,PL,Occupancy,Active
+6300,Repairs & maintenance,PL,Store operating costs,Active
+6310,Cleaning,PL,Store operating costs,Active
+6400,Card processing fees,PL,Store operating costs,Active
+6410,Bank charges,PL,Central overheads,Active
+6500,Marketing,PL,Central overheads,Active
+6600,Insurance,PL,Central overheads,Active
+6700,IT & software,PL,Central overheads,Active
+6800,Professional fees,PL,Central overheads,Active
+6900,Depreciation,PL,Depreciation,Active
+7000,Interest expense,PL,Finance costs,Active
+9999,Suspense,BS,Suspense,Active
