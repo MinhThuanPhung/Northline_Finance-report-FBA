@@ -7,6 +7,26 @@ month-end close, budget vs actual, variance commentary, H2 forecast and working 
 
 <img width="680" height="482" alt="image" src="https://github.com/user-attachments/assets/a93ce549-739a-4b00-b878-d33a8c280d28" />
 
+## About the data
+
+All data in this project is **synthetic**. It was generated to practise FP&A work and does not
+represent any real company, store, employee or supplier. "Northline Convenience" and its
+stores are fictional.
+
+The dataset was designed to behave like a real retailer's month-end data:
+
+- **18 months of actuals** (Jan 2025 – Jun 2026) for 6 stores and a head office: general ledger,
+  bank statements, sales by category and payroll.
+- **FY2026 budget** by account, store and month, with the driver assumptions behind it.
+- **Realistic patterns**: seasonality, 4- and 5-week trading months, Irish VAT-free retail
+  margins by category, minimum-wage increases and energy price changes.
+- **Planted issues** that a finance analyst would meet in practice: posting errors, duplicates,
+  a legacy account code, cut-off and accrual errors, unreconciled bank items, and errors in the
+  budget itself. Finding and correcting these is part of the project.
+
+Because the data is synthetic, the figures and findings illustrate the analysis method,
+not real business performance.
+
 ## Key findings (H1 2026)
 - EBITDA €464k, €115k (20%) below budget; FY forecast €1.13m vs €1.35m budget.
 - Sales +2.3% vs PY, entirely price-driven; S04 lost €100k of sales to roadworks.
@@ -29,4 +49,5 @@ Update the DataFolder parameter → Data → Refresh All → pick a store on the
 Excel, Power Query (M), SUMIFS / named ranges, waterfall and combo charts.
 
 ## Notes
-Synthetic data created for practice. Balance sheet balances are pre-adjustment.
+- Synthetic data, created for practice (see *About the data*).
+- Balance sheet balances are pre-adjustment; month-end adjustments affect the P&L only.
